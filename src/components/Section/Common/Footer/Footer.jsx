@@ -44,7 +44,7 @@ const Footer = () => {
 
                   <div className="footer-widget__about-inner">
                     <p className="text1">
-                      Jalkovečka ulica 106<br></br>
+                      Splitska ulica 8<br></br>
                       42000 Varaždin<br></br>
                       Hrvatska
                     </p>

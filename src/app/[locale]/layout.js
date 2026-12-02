@@ -13,7 +13,6 @@ import "~/assets/css/module-css/footer.css";
 import "~/assets/css/module-css/header.css";
 import { Metadata } from "~/components/Section/Common/Metadata/Metadata";
 import ClientProvider from './ClientProvider';
-import {redirect} from "next/navigation";
 
 // Define i18n config directly to avoid import issues
 const i18nConfig = {
@@ -26,14 +25,15 @@ export function generateStaticParams() {
     return i18nConfig.locales.map(locale => ({ locale }));
 }
 
-export default function RootLayout({ children, params }) {
+export default async function RootLayout({ children, params }) {
     const { locale = i18nConfig.defaultLocale } = params || {};
 
     // Validate that the locale exists
     if (locale && !i18nConfig.locales.includes(locale)) {
         throw new Error(`Invalid locale: ${locale}`);
     }
-    // redirect('/hr');
+    const messages = (await import(`../../../messages/${locale}.json`)).default;
+
     return (
         <html lang={locale || 'hr'}>
         <head>
@@ -51,7 +51,7 @@ export default function RootLayout({ children, params }) {
                   content="Logistika, Logistics, Prijevoz, Transport, Kamion, Kombi, Avionski prijevoz, Logx, Logx logistika, Logx prijevoz"/>
         </head>
         <body>
-        <ClientProvider locale={locale}>
+        <ClientProvider locale={locale} messages={messages}>
             {children}
         </ClientProvider>
         </body>

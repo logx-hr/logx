@@ -139,6 +139,11 @@
     "form-message": "Poruka",
     "form-button": "Pošalji poruku",
     "form-email-submitted": "E-mail uspješno poslan!",
-    "form-email-not-submitted": "Došlo je do greške, email nije poslan!"
+    "form-email-not-submitted": "Došlo je do greške, email nije poslan!",
+    "hero-intro": "Imate pitanje ili trebate ponudu za prijevoz? Javite se izravno nekome iz našeg tima ili nam pošaljite poruku, odgovaramo brzo.",
+    "team-subtitle": "Naš tim",
+    "team-title": "Ljudi koji pokreću vašu robu",
+    "role-owner": "Vlasnik",
+    "form-intro": "Opišite što trebate prevesti, odakle i kamo, a mi ćemo vam se javiti s ponudom."
   }
 }
