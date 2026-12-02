@@ -139,6 +139,11 @@
     "form-message": "Nachricht",
     "form-button": "Nachricht senden",
     "form-email-submitted": "E-Mail erfolgreich gesendet!",
-    "form-email-not-submitted": "E-Mail nicht gesendet, Fehler aufgetreten!"
+    "form-email-not-submitted": "E-Mail nicht gesendet, Fehler aufgetreten!",
+    "hero-intro": "Haben Sie eine Frage oder benötigen Sie ein Transportangebot? Kontaktieren Sie direkt jemanden aus unserem Team oder schreiben Sie uns, wir antworten schnell.",
+    "team-subtitle": "Unser Team",
+    "team-title": "Die Menschen, die Ihre Ware bewegen",
+    "role-owner": "Inhaber",
+    "form-intro": "Beschreiben Sie, was transportiert werden soll, von wo und wohin, und wir melden uns mit einem Angebot."
   }
 }

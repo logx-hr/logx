@@ -139,6 +139,11 @@
     "form-message": "Mensaje",
     "form-button": "Enviar mensaje",
     "form-email-submitted": "¡Correo electrónico enviado con éxito!",
-    "form-email-not-submitted": "¡Correo electrónico no enviado, ocurrió un error!"
+    "form-email-not-submitted": "¡Correo electrónico no enviado, ocurrió un error!",
+    "hero-intro": "¿Tiene alguna pregunta o necesita un presupuesto de transporte? Contacte directamente con alguien de nuestro equipo o envíenos un mensaje, respondemos rápidamente.",
+    "team-subtitle": "Nuestro equipo",
+    "team-title": "Las personas que mueven su mercancía",
+    "role-owner": "Propietario",
+    "form-intro": "Cuéntenos qué necesita transportar, desde dónde y hacia dónde, y le responderemos con una oferta."
   }
 }

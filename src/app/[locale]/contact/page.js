@@ -1,23 +1,24 @@
 "use client"
-import PageHeader from "~/components/Section/Common/PageHeader";
+import ContactHero from "~/components/Section/Contact/ContactHero";
+import TeamSection from "~/components/Section/Contact/TeamSection";
 import ContactUsSection from "~/components/Section/Contact/ContactUsSection";
 import MapSection from "~/components/Section/Contact/MapSection";
 import Footer from "~/components/Section/Common/Footer";
 import Header from "~/components/Section/Common/Header";
-import {useTranslations} from "next-intl";
-
-
+import styles from "~/components/Section/Contact/Contact.module.css";
 
 const ContactPage = () => {
-    const t = useTranslations();
   return (
-    <>
-     <Header/>
-      <PageHeader title={t('contact.section-title')}/>
-      <ContactUsSection />
-      <MapSection />
-      <Footer />
-    </>
+    <div className="fix">
+      <Header/>
+      <main className={styles.page}>
+        <ContactHero/>
+        <TeamSection/>
+        <ContactUsSection/>
+        <MapSection/>
+      </main>
+      <Footer/>
+    </div>
   );
 };
 

@@ -139,6 +139,11 @@
     "form-message": "Message",
     "form-button": "Send message",
     "form-email-submitted": "Email sent successfully!",
-    "form-email-not-submitted": "Email not sent, error occurred!"
+    "form-email-not-submitted": "Email not sent, error occurred!",
+    "hero-intro": "Have a question or need a transport quote? Reach out to someone on our team directly or send us a message, we reply quickly.",
+    "team-subtitle": "Our team",
+    "team-title": "The people moving your goods",
+    "role-owner": "Owner",
+    "form-intro": "Tell us what you need moved, from where and to where, and we'll get back to you with an offer."
   }
 }
