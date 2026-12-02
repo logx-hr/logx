@@ -4,6 +4,7 @@ export const team = [
     {
         name: "Damir Furjan",
         roleKey: "contact.role-owner",
+        ownRow: true, // shown on a separate row below the others on desktop
         image: "/img/team/damir-furjan.jpg",
         focus: "15% 30%",
     },

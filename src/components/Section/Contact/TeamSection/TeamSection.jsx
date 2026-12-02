@@ -15,7 +15,7 @@ const TeamSection = () => {
 
                 <div className={styles.teamGrid}>
                     {team.map((member) => (
-                        <article className={styles.card} key={member.name}>
+                        <article className={member.ownRow ? styles.cardOwnRow : styles.card} key={member.name}>
                             <div className={styles.cardPhoto}>
                                 <img src={member.image} alt={member.name} loading="lazy"
                                      style={{objectPosition: member.focus}}/>
